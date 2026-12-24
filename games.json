@@ -1,0 +1,10 @@
+{
+  "games": [
+    {
+      "package": "com.quietgames.mahjong",
+      "title": "Маджонг",
+      "subtitle": "Спокойный пасьянс без таймера",
+      "url": "https://www.rustore.ru/catalog/app/com.quietgames.mahjong"
+    }
+  ]
+}
