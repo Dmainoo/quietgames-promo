@@ -4,7 +4,8 @@
       "package": "com.quietgames.mahjong",
       "title": "Маджонг",
       "subtitle": "Спокойный пасьянс без таймера",
-      "url": "https://www.rustore.ru/catalog/app/com.quietgames.mahjong"
+      "url": "https://www.rustore.ru/catalog/app/com.quietgames.mahjong",
+      "icon_url": "https://raw.githubusercontent.com/Dmainoo/quietgames-promo/refs/heads/main/mahjong.png"
     }
   ]
 }
