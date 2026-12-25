@@ -6,6 +6,13 @@
       "subtitle": "Спокойный пасьянс без таймера",
       "url": "https://www.rustore.ru/catalog/app/com.quietgames.mahjong",
       "icon_url": "https://raw.githubusercontent.com/Dmainoo/quietgames-promo/refs/heads/main/mahjong.png"
+    },
+    {
+      "package": "com.quietgames.blockblast",
+      "title": "Блок Бласт",
+      "subtitle": "Уютная головоломка с блоками без таймера",
+      "url": "https://www.rustore.ru/catalog/app/com.quietgames.blockblast",
+      "icon_url": "https://raw.githubusercontent.com/Dmainoo/quietgames-promo/refs/heads/main/blockblast.png"
     }
   ]
 }
